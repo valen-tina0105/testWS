@@ -1,0 +1,5 @@
+co\edu\unipiloto\ws\testws\entidad\Person.class
+co\edu\unipiloto\ws\testws\JakartaRestConfiguration.class
+co\edu\unipiloto\ws\testws\entidad\Service.class
+co\edu\unipiloto\ws\testws\resources\JakartaEE10Resource.class
+co\edu\unipiloto\ws\testws\RestApplication.class
